@@ -1,7 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
 
+:root {
+    --main-content-color: #2BE496;
+    --white-color: #F7FBF9;
+    --catalogue-color: #0D2B20;
+    --black-color: #1f2937;
+
+}
+
 body {
     margin: 0px;
+    display: grid;
+    height: 100vh;
+    grid-template-rows: 250px 1fr;
+    grid-template-columns: 1fr;
 }
 
 .header {
@@ -14,11 +26,15 @@ body {
     background-size: cover;
     background-position: top;
     height: 250px;
-    color: #F7FBF9;
+    color: var(--white-color)
 }
 
 .main-content {
-    background: #2BE496;
+    background: var(--catalogue-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .controls {
@@ -27,7 +43,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    gap: 20px;
+    gap: 200px;
 }
 
 .searchbar {
@@ -37,6 +53,7 @@ body {
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    color: var(--white-color)
 }
 
 .searchbar input {
@@ -50,11 +67,43 @@ body {
     box-sizing: border-box;
     font-family: 'Courier New', Courier, monospace;
     font-size: 16px;
-    color: #1f2937;
+    color: var(--black-color);
 }
 
 .searchbar input:focus {
     outline: none; 
     border-color: #3b82f6;
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.add-book {
+    background: var(--white-color);
+    border: none;
+    height: 75px;
+    width: 125px;
+    border-radius: 20px;
+    font-size: 24px;
+    font-family: 'Courier New', 'Courier New', Courier, monospace;
+}
+
+.catalogue {
+    width: 85%;
+    height: 60%;
+    background: var(--main-content-color);
+    border-radius: 20px;
+    display: grid;
+    padding: 20px;
+    gap: 20px;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* switch this to grid-auto-flow or smth */
+    place-items: center;
+}
+
+.book-card {
+    background: var(--white-color);
+    width: 300px;
+    height: 150px;
+    border-radius: 20px;
+    padding: 20px;
 }
