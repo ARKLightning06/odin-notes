@@ -94,16 +94,38 @@ body {
     display: grid;
     padding: 20px;
     gap: 20px;
-    grid-template-rows: 1fr 1fr;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    /* switch this to grid-auto-flow or smth */
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));   
+    grid-template-rows: repeat(auto-fill, minmax(200px, 1fr));   
     place-items: center;
 }
 
 .book-card {
+/* HTML: <div class="hexagon"></div> */
+    height: 200px; /* adjust to control the size  */
+    aspect-ratio: 1/cos(30deg);
+    clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
+
     background: var(--white-color);
-    width: 300px;
-    height: 150px;
+    /* width: 300px;
+    height: 150px; */
     border-radius: 20px;
     padding: 20px;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Courier New', 'Courier New', Courier, monospace;
+    color: var(--black-color);
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+
+}
+
+.book-card-interior {
+    display: grid;  
+    place-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 25% 18%;
+    overflow: hidden;
+    margin: -20px;
 }
