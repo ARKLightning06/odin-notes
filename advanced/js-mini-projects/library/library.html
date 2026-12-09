@@ -6,7 +6,7 @@
     <title>Odin Library</title>
     <link rel="stylesheet" href="library-styles.css">
 </head>
-<body>
+<body class="library-body">
     <div class="header">Welcome to Bob's Library</div>
     <div class="main-content">
         <div class="controls">
@@ -14,19 +14,30 @@
                 Search the Library
                 <input>
             </div>
-            <button class="add-book">Add Book</button>
-        </div>
-        <div class="catalogue">
-            <div class="book-card">
-                <div class="book-card-interior">
-                    <div><strong>Title:</strong> A Quart of Hugs and Kisses</div>
-                    <div><strong>Author:</strong>  Sarah J Maas</div>
-                    <div><strong>Pages:</strong>  42</div>
-                    <div><strong>Read:</strong>  yes</div>
-                    <div><strong>Reserved:</strong>  no</div>
+            <button class="add-book" id="add-book-button">Add Book</button>
+            <dialog class="add-book-dialog" id="dialog">
+                <div class="dialog-interior">
+                    <form id="add-book-form">
+                        Book Title: <input name="title" type="text" required>
+                        <br>
+                        Book Author: <input name="author" type="text" required>
+                        <br>
+                        Pages: <input name ="pages" type="number" required>
+                        <br>
+                        Read: <input name="read" type="checkbox">
+                        <br>
+                        Reserved: <input name="reserved" type="checkbox">
+                        <br>
+                        <br>
+                        <button class="submit-add-book" id="subit-add-book">Add</button>
+                    </form>
                 </div>
-            </div>
+            </dialog>
+        </div>
+        <div class="catalogue" id="catalogue">
+
         </div>
     </div>
+    <script src="library-scripts.js"></script>
 </body>
 </html>
