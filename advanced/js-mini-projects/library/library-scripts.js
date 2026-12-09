@@ -40,11 +40,21 @@ class Library {
                 bookCardInterior.appendChild(textDiv);
 
             }
+            const cardButtons = document.createElement("div");
+
+            const toggleReadButton = document.createElement("button");
+            toggleReadButton.classList.add("card-button");
+            toggleReadButton.textContent = "Read";
+            cardButtons.appendChild(toggleReadButton);
+            toggleReadButton.addEventListener("click", () => this.toggleBookRead(book.uniqueID));
+
             const deleteButton = document.createElement("button");
-            deleteButton.classList.add("delete-button");
+            deleteButton.classList.add("card-button");
             deleteButton.textContent = "Delete";
-            bookCardInterior.appendChild(deleteButton);
+            cardButtons.appendChild(deleteButton);
             deleteButton.addEventListener("click", () => this.deleteBookButtonPressed(book.uniqueID));
+
+            bookCardInterior.appendChild(cardButtons);
 
             bookCard.appendChild(bookCardInterior);
             this.catalogue.appendChild(bookCard);
@@ -60,6 +70,14 @@ class Library {
         // function to handle when the delete book button is pressed. 
         const delBook = this.libraryArr.find(book => book.uniqueID == bookID);
         this.libraryArr = this.libraryArr.filter(book => book.uniqueID != bookID);
+        this.updateCatalogueDisplay();
+    }
+
+    toggleBookRead(bookID) {
+        // function to toggle if a book has been read or not 
+        const togBook = this.libraryArr.find(book => book.uniqueID == bookID);
+        togBook.read = !togBook.read;
+        togBook.contents = [togBook.title, togBook.author, togBook.pages, togBook.read, togBook.isReserved];
         this.updateCatalogueDisplay();
     }
 

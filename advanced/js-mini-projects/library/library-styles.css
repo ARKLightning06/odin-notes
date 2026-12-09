@@ -169,7 +169,7 @@ form input[type="checkbox"] {
 }
 
 .submit-add-book,
-.delete-button {
+.card-button {
     background: var(--catalogue-color);
     border: none;
     height: 60px;
@@ -180,8 +180,17 @@ form input[type="checkbox"] {
     font-family: 'Courier New', 'Courier New', Courier, monospace;
 }
 
-.delete-button {
+.card-button {
     height: 40px;
     width: 80px;
     font-size: 16px;
+    margin: 5px;
+}
+
+.red {
+    background: red;
+}
+
+.green {
+    background: green;
 }
