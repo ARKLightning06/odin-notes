@@ -187,10 +187,9 @@ form input[type="checkbox"] {
     margin: 5px;
 }
 
-.red {
-    background: red;
-}
-
-.green {
-    background: green;
+.home-link {
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 1em;
+    
 }
