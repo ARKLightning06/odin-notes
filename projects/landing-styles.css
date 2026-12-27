@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Roboto:ital,wght@0,100..900;1,100..900&family=Skranji:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0px;
+}
+
+.main-page {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: 60px;
+}
+
+.header-logo {
+    color: #F9FAF8;
+    font-size: 24px;
+    padding-left: 120px;
+    font-weight: bold;
+}
+
+.header-links {
+    list-style-type: none;
+    display: flex;
+    padding-right: 120px;
+    gap: 24px;
+    text-align: center;
+}
+
+.header-link {
+    text-decoration: none;
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.awesome {
+    background: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: 500px;
+    gap: 100px;
+}
+
+.awesome-left {
+    flex-basis: 700px;
+    margin-left: 120px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.awesome-right {
+    flex-basis: 600px;
+    background: gray;
+    color: #E5E7EB;
+    font-weight: 18px;
+    margin-right: 120px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.awesome-header {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.awesome-body {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.awesome-button {
+    background: #3882F6;
+    font-size: 18px;
+    color: #F9FAF8;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 15%;
+    border: none;
+}
+
+.info {
+    flex-basis: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.info-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.info-illustration-container {
+    display: flex;
+    margin-bottom: 50px;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.info-iullustration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-rounded-box {
+    height: 100px;
+    width: 100px;
+    border: 5px solid #3882F6;
+    border-radius: 20%;
+    align-self: center;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.info-rounded-box-bird {
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    object-position: center;
+    border: 5px solid #3882F6;
+    border-radius: 20%;
+    align-self: center;
+    margin: auto;
+    margin-bottom: 30px;
+    display: block;
+}
+
+.info-illustration-text {
+    text-align: center;
+    font-size: 18px;
+    color: #1F2937;
+    font-style: italic;
+    display: block;
+    width: 150px;
+}
+
+.quote {
+    display: flex;
+    flex-basis: 500px;
+    background: #E5E7EB;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.quote-body {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    align-self: flex-start;
+    margin: 30px;
+    font-style: italic;
+}
+
+.quote-signature {
+    align-self: flex-end;
+    color: #1F2937;
+    font-weight: 900;
+    font-size: 28px;
+}
+
+.action {
+    display: flex;
+    flex-basis: 400px;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-container-blue {
+    background: #3882F6;
+    color: #F9FAF8;
+    flex: auto;
+    align-self: stretch;
+    margin: 150px;
+    padding: 40px;
+    border-radius: 5%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.action-left {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 3;
+    justify-content: flex-start;
+}
+
+.action-left-top {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.action-left-bottom {
+    font-size: 18px;
+}
+
+.action-right {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-button {
+    border: 3px solid #F9FAF8;
+    background: #3882F6;
+    color: #F9FAF8;
+    height: 50px;
+    width: 120px;
+    border-radius: 10%;
+}
+
+.footer {
+    flex-basis: 100px;
+    background: #1F2937;
+    color: #E5E7EB;
+    align-self: stretch;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

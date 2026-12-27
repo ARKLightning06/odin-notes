@@ -340,6 +340,10 @@ div#rps-ui-exit {
   color: red;
 }
 
+.centered {
+  text-align: center;
+}
+
 #flex-body {
   display: flex;
   flex-wrap: wrap;
